@@ -109,11 +109,7 @@ const maulik = {
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Maulik176/Maulik176/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
-<p align="center">
-  <img src="./profile-gravity/gravity.svg" alt="Contributions falling under gravity" />
+  <img src="./profile-snake-gravity/snake-gravity.svg" alt="Snake eats my contributions and drops them into my name" />
 </p>
 
 ---
