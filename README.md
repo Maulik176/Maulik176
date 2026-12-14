@@ -112,6 +112,10 @@ const maulik = {
   <img src="https://raw.githubusercontent.com/Maulik176/Maulik176/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
+<p align="center">
+  <img src="./profile-gravity/gravity.svg" alt="Contributions falling under gravity" />
+</p>
+
 ---
 
 ## 🧩 Practice
