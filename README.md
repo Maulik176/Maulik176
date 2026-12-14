@@ -103,6 +103,10 @@ const maulik = {
   <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Maulik176/Maulik176/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
 ---
 
 ## 🧩 Practice
