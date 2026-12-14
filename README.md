@@ -1,103 +1,121 @@
-# Hi, I'm Maulik <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32">
- 
-**ServiceNow Developer @ [Aavenir](https://www.aavenir.com/)** · Ahmedabad, India
- 
-I build custom ServiceNow applications and work on client implementations by day, and ship hackathon projects by night.
- 
-- 💼 ServiceNow developer at Aavenir: custom apps, Service Portal, UI Builder, Flow Designer, and third-party integrations
-- 🎓 B.Tech in Computer Science, Ahmedabad University (2020–2024)
-- 🏅 ServiceNow certified: **CSA**, **CIS – Data Foundations**, **Suite Certification – Data Foundations** · next up: **CAD**
-- 🏆 **7th / ~2,989** (solo) at the OpenAI × NamasteDev Codex Hackathon with [CodeConcerto](https://code-concerto.vercel.app)
-- 🌱 Currently sharpening DSA and starting system design
-- 🏐 Volleyball setter · 🎸 guitar and singing
- 
----
- 
-## 🚀 Featured Projects
- 
-| Project | What it does |
-|---|---|
-| 🎼 [**CodeConcerto**](https://code-concerto.vercel.app) | Turns code and Git diffs into music. 7th of ~2,989 at the OpenAI × NamasteDev Codex Hackathon. |
-| 🎙️ [**Yapifier**](https://github.com/Maulik176/Yapifier) | A voice-driven video editor you control without touching the keyboard ([live](https://yapifier.vercel.app)). Built for the WeMakeDevs × Wispr Flow *No Hands* challenge. |
-| 🐱 **Purrsona** | Top 50 at Graph Hacks (FalkorDB). |
- 
----
- 
-## 🛠️ Tech Stack
- 
-**ServiceNow**
- 
-<p>
-<img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Flow_Designer-293E40?style=for-the-badge" />
-<img src="https://img.shields.io/badge/UI_Builder-293E40?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Service_Portal-293E40?style=for-the-badge" />
+<!-- ===== HEADER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3d2b,100:62D84E&height=220&section=header&text=Maulik%20Ranadive&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ServiceNow%20Developer%20%E2%80%A2%20Hackathon%20Builder&descAlignY=58&descSize=18" />
 </p>
- 
-**Languages**
- 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,python&perline=8" />
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=62D84E&center=true&vCenter=true&width=600&lines=ServiceNow+Developer+%40+Aavenir;Building+custom+apps+on+the+Now+Platform;7th+%2F+2%2C989+at+OpenAI+%C3%97+NamasteDev+Codex+Hackathon;I+turn+code+into+music+%F0%9F%8E%BC;Volleyball+setter+%7C+Guitarist+%F0%9F%8F%90%F0%9F%8E%B8" />
   </a>
 </p>
- 
-**Frontend**
- 
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
+
+<p align="center">
+  <a href="https://mr-portfolio-dun.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/maulik-ranadive/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/MRVB331852"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="mailto:maulikranadive355@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.instagram.com/__maulik__17__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
- 
-**Backend & Databases**
- 
-<p>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
+
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Maulik176.Maulik176&left_color=0d1117&right_color=62D84E" />
 </p>
- 
-**Cloud & Tools**
- 
-<p>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
- 
+
 ---
- 
+
+## ⚡ About Me
+
+```js
+const maulik = {
+  role:        "ServiceNow Developer @ Aavenir",
+  location:    "Ahmedabad, India 🇮🇳",
+  education:   "B.Tech CSE, Ahmedabad University (2020–2024)",
+  certified:   ["CSA", "CIS – Data Foundations", "Suite – Data Foundations"],
+  nextUp:      "CAD (2027)",
+  dayJob:      ["Custom Apps", "Service Portal", "UI Builder", "Flow Designer", "Integrations"],
+  nightJob:    "Shipping hackathon projects 🌙",
+  learning:    ["DSA", "System Design"],
+  offline:     ["🏐 Volleyball setter", "🎸 Guitar & singing"],
+};
+```
+
+---
+
+## 🏆 Highlights
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🎼 CodeConcerto</h3>
+      <sub>Turns code & Git diffs into music</sub><br/><br/>
+      <b>7th / ~2,989</b> (solo)<br/>
+      <sub>OpenAI × NamasteDev Codex Hackathon</sub><br/><br/>
+      <a href="https://code-concerto.vercel.app">Live ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <h3>🎙️ Yapifier</h3>
+      <sub>Voice-driven video editor, no hands needed</sub><br/><br/>
+      <b>WeMakeDevs × Wispr Flow</b><br/>
+      <sub>"No Hands" challenge</sub><br/><br/>
+      <a href="https://yapifier.vercel.app">Live ↗</a> ·
+      <a href="https://github.com/Maulik176/Yapifier">Code ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <h3>🐱 Purrsona</h3>
+      <sub>Graph-powered project</sub><br/><br/>
+      <b>Top 50</b><br/>
+      <sub>Graph Hacks (FalkorDB)</sub><br/><br/>
+      &nbsp;
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flow_Designer-293E40?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UI_Builder-293E40?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Service_Portal-293E40?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css,react,nextjs,redux,tailwind,nodejs,express,mongodb,mysql,vercel,gcp,git,vscode,figma&perline=10" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
- 
-<p>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Maulik176&theme=radical" width="700" />
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Maulik176&show_icons=true&hide_border=true&bg_color=0d1117&title_color=62D84E&icon_color=62D84E&text_color=c9d1d9" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Maulik176&hide_border=true&background=0d1117&ring=62D84E&fire=62D84E&currStreakLabel=62D84E&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
 </p>
-<p>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Maulik176&theme=radical&layout=compact" />
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Maulik176&layout=compact&hide_border=true&bg_color=0d1117&title_color=62D84E&text_color=c9d1d9" />
 </p>
- 
-![Snake animation](https://raw.githubusercontent.com/Maulik176/Maulik176/output/github-contribution-grid-snake.svg)
- 
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Maulik176&bg_color=0d1117&color=62D84E&line=62D84E&point=ffffff&area=true&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Maulik176/Maulik176/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
 ---
- 
-## 📫 Find me on
- 
-[<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />](https://mr-portfolio-dun.vercel.app)
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/maulik-ranadive/)
-[<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />](https://x.com/MRVB331852)
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:maulikranadive355@gmail.com)
-[<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />](https://www.instagram.com/__maulik__17__/)
- 
-**Practice:**
-[<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />](https://leetcode.com/user4360g/)
-[<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />](https://www.hackerrank.com/maulik_r1)
- 
-![](https://visitor-badge.laobi.icu/badge?page_id=Maulik176.Maulik176)
- 
+
+## 🧩 Practice
+
+<p align="center">
+  <a href="https://leetcode.com/user4360g/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.hackerrank.com/maulik_r1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+</p>
+
+<!-- ===== FOOTER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:62D84E,50:1f3d2b,100:0d1117&height=120&section=footer" />
+</p>
