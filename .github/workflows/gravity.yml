@@ -1,0 +1,34 @@
+name: Gravity contributions
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: flycran/github-gravity@v3.4.1
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          text: MAULIK
+          text-color: "#62D84E"
+          background-color: transparent
+          shape: square
+          restitution: "0.2"
+          output-path: profile-gravity/gravity.svg
+
+      - name: Commit & push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A profile-gravity
+          git diff --cached --quiet || git commit -m "Update gravity contributions"
+          git push
