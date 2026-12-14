@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=62D84E&center=true&vCenter=true&width=600&lines=ServiceNow+Developer+%40+Aavenir;Building+custom+apps+on+the+Now+Platform;7th+%2F+2%2C989+at+OpenAI+%C3%97+NamasteDev+Codex+Hackathon;I+turn+code+into+music+%F0%9F%8E%BC;Volleyball+setter+%7C+Guitarist+%F0%9F%8F%90%F0%9F%8E%B8" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=62D84E&center=true&vCenter=true&width=820&lines=ServiceNow+Developer+%40+Aavenir;Building+custom+apps+on+the+Now+Platform;7th+%2F+2%2C989+at+OpenAI+%C3%97+NamasteDev+Codex+Hackathon;I+turn+code+into+music+%F0%9F%8E%BC;Volleyball+setter+%7C+Guitarist+%F0%9F%8F%90%F0%9F%8E%B8" />
   </a>
 </p>
 
