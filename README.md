@@ -62,10 +62,11 @@ const maulik = {
     </td>
     <td align="center" width="33%">
       <h3>🐱 Purrsona</h3>
-      <sub>Graph-powered project</sub><br/><br/>
+      <sub>Your writing voice in a FalkorDB graph that writes like you</sub><br/><br/>
       <b>Top 50</b><br/>
       <sub>Graph Hacks (FalkorDB)</sub><br/><br/>
-      &nbsp;
+      <a href="https://purrsona-production.up.railway.app/">Live ↗</a> ·
+      <a href="https://github.com/Maulik176/purrsona">Code ↗</a>
     </td>
   </tr>
 </table>
