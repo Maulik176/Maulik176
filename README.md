@@ -90,20 +90,17 @@ const maulik = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Maulik176&show_icons=true&hide_border=true&bg_color=0d1117&title_color=62D84E&icon_color=62D84E&text_color=c9d1d9" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Maulik176&hide_border=true&background=0d1117&ring=62D84E&fire=62D84E&currStreakLabel=62D84E&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Maulik176&layout=compact&hide_border=true&bg_color=0d1117&title_color=62D84E&text_color=c9d1d9" />
+  <img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="180" src="https://streak-stats.demolab.com?user=Maulik176&hide_border=true&background=0d1117&ring=62D84E&fire=62D84E&currStreakLabel=62D84E&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Maulik176&bg_color=0d1117&color=62D84E&line=62D84E&point=ffffff&area=true&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Maulik176/Maulik176/output/github-contribution-grid-snake-dark.svg" />
+  <img height="180" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+  <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </p>
 
 ---
